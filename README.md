@@ -1,4 +1,4 @@
-# Prodding Best Paper award administrators towards transparency: results of a randomised email intervention
+# A randomised trial of feedback emails to improve transparency, inclusivity, and support for Open Science in “Best Paper” awards
 
 Data and code for the manuscript:
 
@@ -140,7 +140,7 @@ The bootstrap confidence intervals use `set.seed(2026)`, so results are reproduc
 
 ## Contact
 
-Marija Purgar, University of Alberta. purgarfi@ualberta.ca
+Marija Purgar, University of Alberta: purgarfi@ualberta.ca
 
 ## Licence
 
