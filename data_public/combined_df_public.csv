@@ -1,0 +1,371 @@
+record_nr,group,time,Target career stage of eligible applicants,Flexibility of the eligibility criteria,Inclusivity statement,Assessor transparency,Process transparency,Feedback availability,Criteria transparency,Valuing Open Science,Self-nomination allowed,Letter required,Award impact metrics mentioned,Award impact metrics only,Award contact provided,Award integrity mentioned,Award cash,Award cash max USD per person
+1,wolf-before,before,student,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,500
+1,wolf-after,after,student,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,500
+2,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,250
+2,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,yes,yes,250
+3,bear-before,before,student,no,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,500
+3,bear-after,after,student,no,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,500
+4,bear-before,before,"student, early-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+4,bear-after,after,"student, early-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+5,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+5,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+6,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+6,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+7,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,yes,no,yes,5365
+7,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,yes,no,yes,5840
+8,bear-before,before,"student, early-career",no,no,yes,no,no,no,no,no,yes,no,no,no,no,yes,NA
+8,bear-after,after,early-career,no,no,yes,no,no,no,no,no,no,no,no,no,no,yes,NA
+10,bear-before,before,"student, early-career",no,no,no,no,no,no,no,no,no,no,no,no,no,yes,500
+10,bear-after,after,"student, early-career",no,no,no,no,no,no,no,no,yes,no,no,no,yes,yes,500
+11,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+11,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+12,bear-before,before,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,NA
+12,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+13,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+13,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+14,bear-before,before,any career stage,not applicable,no,no,no,no,yes,no,yes,no,yes,no,yes,no,no,NA
+14,bear-after,after,any career stage,not applicable,no,no,no,no,yes,no,yes,yes,yes,no,yes,no,no,NA
+15,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+15,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+16,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,5000
+16,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,5000
+17,bear-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,no,no,no,NA
+17,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,no,no,NA
+19,wolf-before,before,"early-career, mid-career",not applicable,yes,yes,no,no,no,no,yes,yes,no,no,yes,yes,yes,500
+19,wolf-after,after,"early-career, mid-career",not applicable,yes,yes,no,no,no,no,yes,yes,no,no,yes,yes,yes,1000
+20,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+20,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+21,bear-before,before,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,NA
+21,bear-after,after,any career stage,not applicable,yes,yes,no,no,yes,no,no,no,no,no,no,yes,no,NA
+22,wolf-before,before,student,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,yes,yes,250
+22,wolf-after,after,student,not applicable,yes,yes,no,no,no,no,no,yes,no,no,yes,yes,yes,250
+23,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,yes,yes,10990
+23,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,yes,yes,12607
+26,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+26,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+27,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,yes,no,no,no,no,no,yes,500
+27,wolf-after,after,student,not applicable,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,500
+28,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,934
+28,bear-after,after,early-career,yes,no,yes,no,no,no,no,no,no,no,no,no,no,yes,268
+30,wolf-before,before,early-career,not applicable,no,no,no,no,yes,no,yes,no,no,no,no,no,no,NA
+30,wolf-after,after,early-career,not applicable,no,no,no,no,yes,no,yes,no,no,no,no,no,no,NA
+31,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,yes,no,yes,NA
+31,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,yes,no,yes,NA
+32,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+32,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+33,wolf-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,no,no,no,yes,550
+33,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,633
+34,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,yes,NA
+34,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,no,yes,yes,NA
+36,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,no,yes,2500
+36,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,no,yes,2500
+37,bear-before,before,"student, early-career, mid-career",not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+37,bear-after,after,"student, early-career, mid-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+38,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+38,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+39,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,545
+39,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,534
+40,bear-before,before,"student, early-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1100
+40,bear-after,after,"student, early-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1250
+41,bear-before,before,"student, early-career",no,no,yes,no,no,no,no,yes,no,no,no,yes,no,yes,1000
+41,bear-after,after,"student, early-career",no,no,yes,no,no,no,no,yes,no,no,no,yes,no,yes,1000
+42,wolf-before,before,"student, early-career",no,no,yes,no,no,no,no,no,yes,no,no,no,yes,no,NA
+42,wolf-after,after,"student, early-career",no,no,yes,no,no,no,no,no,yes,no,no,no,yes,no,NA
+43,wolf-before,before,"student, early-career",no,no,yes,no,no,no,no,no,yes,no,no,no,no,yes,NA
+43,wolf-after,after,"student, early-career",no,no,yes,no,no,no,no,no,yes,no,no,yes,no,yes,NA
+44,wolf-before,before,"student, early-career",no,no,yes,no,no,no,no,yes,yes,no,no,yes,no,yes,1000
+44,wolf-after,after,"student, early-career",no,no,yes,no,no,no,no,yes,yes,no,no,yes,no,yes,1000
+46,wolf-before,before,early-career,yes,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,310
+46,wolf-after,after,early-career,yes,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,673
+47,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,yes,no,no,NA
+47,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+48,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+48,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+49,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,no,yes,1500
+49,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,no,yes,1500
+51,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,2000
+51,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,2000
+52,bear-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,yes,yes,1072
+52,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,yes,yes,1146
+53,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,no,NA
+53,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,yes,no,NA
+54,wolf-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,no,yes,no,NA
+54,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,yes,no,NA
+55,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+55,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+56,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,no,yes,1000
+56,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,no,yes,1000
+58,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+58,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+59,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,yes,no,no,no,no,no,no,no,NA
+59,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,yes,no,no,no,no,no,no,no,NA
+60,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,no,yes,750
+60,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,750
+61,wolf-before,before,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,NA
+61,wolf-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,yes,no,yes,1000
+62,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+62,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+63,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,NA
+63,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,NA
+64,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+64,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+65,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+65,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+67,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+67,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,yes,yes,1000
+68,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+68,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,no,NA
+69,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,yes,no,yes,5000
+69,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,yes,no,yes,5000
+70,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,yes,yes,1500
+70,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,no,no,yes,yes,yes,2000
+71,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,no,yes,1500
+71,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,no,yes,1500
+72,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+72,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+73,bear-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,yes,535
+73,bear-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,yes,583
+74,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,no,NA
+74,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+75,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+75,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+76,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,yes,1000
+76,bear-after,after,any career stage,yes,yes,yes,no,no,no,no,yes,yes,no,no,no,no,yes,2044
+77,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+77,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+78,wolf-before,before,early-career,yes,no,no,no,no,no,no,no,no,no,no,yes,no,yes,1307
+78,wolf-after,after,early-career,yes,no,no,no,no,no,no,no,no,no,no,no,no,yes,1355
+79,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+79,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+80,wolf-before,before,student,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,300
+80,wolf-after,after,"student, early-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,300
+81,bear-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,no,no,no,yes,yes,2000
+81,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,no,no,yes,yes,yes,2000
+82,wolf-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,yes,no,no,yes,no,no,NA
+82,wolf-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,yes,no,no,yes,no,no,NA
+83,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+83,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,no,NA
+84,wolf-before,before,early-career,no,no,no,no,no,no,no,no,yes,no,no,yes,no,yes,2000
+84,wolf-after,after,early-career,yes,no,no,no,no,no,no,no,yes,no,no,yes,no,yes,2000
+86,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,yes,no,no,no,yes,1000
+86,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,yes,no,no,no,yes,1000
+87,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,no,NA
+87,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,yes,no,no,NA
+88,bear-before,before,early-career,no,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+88,bear-after,after,early-career,yes,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+89,wolf-before,before,"student, early-career",no,no,no,no,no,no,no,no,yes,no,no,no,no,yes,1500
+89,wolf-after,after,"student, early-career",no,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,1500
+90,bear-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,no,no,no,no,NA
+90,bear-after,after,any career stage,not applicable,no,no,no,no,yes,no,yes,no,yes,no,no,no,no,NA
+92,bear-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,no,NA
+92,bear-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,no,NA
+94,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+94,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+95,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+95,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+96,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+96,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+97,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+97,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+98,bear-before,before,early-career,no,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1262
+98,bear-after,after,early-career,no,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1320
+99,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+99,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+100,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+100,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+101,wolf-before,before,any career stage,not applicable,no,yes,yes,no,yes,no,no,no,no,no,no,no,no,NA
+101,wolf-after,after,any career stage,not applicable,no,yes,yes,no,yes,no,no,no,no,no,no,no,no,NA
+102,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+102,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+103,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,no,NA
+103,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,no,NA
+104,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+104,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+105,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+105,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+106,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+106,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+107,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+107,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+108,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,no,yes,NA
+108,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,no,yes,NA
+110,bear-before,before,"student, early-career",no,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,2500
+110,bear-after,after,"student, early-career",no,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1000
+111,wolf-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,no,NA
+111,wolf-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,no,NA
+112,bear-before,before,early-career,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,1262
+112,bear-after,after,early-career,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,1326
+113,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+113,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+114,wolf-before,before,"student, early-career, mid-career",no,no,no,no,no,yes,no,yes,no,no,no,yes,no,no,NA
+114,wolf-after,after,any career stage,no,no,no,no,no,yes,no,no,yes,no,no,yes,no,no,NA
+115,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+115,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+117,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,5000
+117,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,yes,no,yes,3000
+118,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+118,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+119,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,yes,yes,1500
+119,bear-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,yes,no,no,no,yes,yes,1500
+120,bear-before,before,early-career,yes,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,3000
+120,bear-after,after,early-career,yes,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,3000
+121,bear-before,before,early-career,no,no,no,no,no,no,no,yes,yes,no,no,yes,no,no,NA
+121,bear-after,after,early-career,yes,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,2308
+122,wolf-before,before,student,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,no,yes,2000
+122,wolf-after,after,student,not applicable,no,yes,no,no,no,no,yes,yes,no,no,yes,no,yes,2000
+123,wolf-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,no,yes,yes,2500
+123,wolf-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,no,yes,yes,2500
+124,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,1500
+124,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+125,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,no,yes,yes,500
+125,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,no,yes,yes,2000
+126,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,NA
+126,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+127,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,no,NA
+127,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,no,NA
+128,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+128,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+129,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,yes,no,no,no,no,NA
+129,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,yes,no,no,no,no,NA
+130,wolf-before,before,any career stage,not applicable,yes,no,no,no,no,no,no,no,no,no,yes,no,yes,25000
+130,wolf-after,after,any career stage,not applicable,yes,no,no,no,no,no,no,no,no,no,yes,no,yes,25000
+131,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+131,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+132,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+132,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+133,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+133,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+134,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,25000
+134,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,25000
+135,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,no,NA
+135,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,no,NA
+136,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,10000
+136,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,10000
+137,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,25000
+137,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,25000
+138,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,no,no,NA
+138,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+139,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+139,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+140,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,2500
+140,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,2500
+141,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+141,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+142,wolf-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,yes,no,no,NA
+142,wolf-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,no,no,yes,no,no,NA
+143,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+143,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+144,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,yes,yes,no,no,no,NA
+144,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,yes,no,yes,no,NA
+145,bear-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,yes,NA
+145,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,no,no,yes,no,yes,1000
+146,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+146,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1876
+147,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,350
+147,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,yes,yes,yes,500
+148,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,2000
+148,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,2000
+149,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,2500
+149,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,2500
+150,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,yes,2000
+150,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,no,no,no,no,yes,2000
+151,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+151,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,no,NA
+152,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,NA
+152,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,no,no,NA
+153,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1446
+153,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1456
+154,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+154,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+155,bear-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,yes,2000
+155,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,yes,5000
+156,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+156,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+157,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+157,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,yes,no,no,yes,yes,no,NA
+158,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,no,no,yes,no,yes,2500
+158,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,yes,yes,no,yes,yes,yes,2500
+159,wolf-before,before,"student, early-career",no,no,no,no,no,no,no,no,yes,no,no,yes,no,yes,1550
+159,wolf-after,after,"student, early-career",no,no,yes,no,no,no,no,no,yes,no,no,yes,no,yes,1464
+160,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,660
+160,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,yes,yes,no,no,yes,no,yes,751
+161,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,575
+161,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,606
+162,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,no,no,no,NA
+162,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,yes,yes,no,NA
+163,bear-before,before,"student, early-career, mid-career",no,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+163,bear-after,after,"student, early-career, mid-career",no,yes,no,no,no,no,no,no,no,no,no,no,no,no,NA
+164,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,yes,no,NA
+164,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,yes,no,no,no,yes,no,NA
+165,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+165,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+166,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,1000
+166,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,yes,yes,1000
+167,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,5000
+167,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,5000
+168,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+168,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+169,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+169,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+170,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,yes,no,no,NA
+170,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,no,no,NA
+171,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,2500
+171,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,2500
+172,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+172,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,no,no,no,NA
+173,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,no,NA
+173,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,no,NA
+174,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,no,NA
+174,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,no,NA
+175,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+175,bear-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,yes,no,no,NA
+176,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,yes,no,no,no,no,NA
+176,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,yes,no,no,no,no,NA
+179,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+179,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,yes,no,NA
+180,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,yes,no,no,no,NA
+180,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,yes,no,no,no,NA
+181,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,no,NA
+181,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,no,no,NA
+182,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,yes,1121
+182,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,yes,no,yes,no,no,no,yes,627
+183,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+183,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+184,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,yes,yes,1000
+184,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,yes,yes,1000
+185,wolf-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1100
+185,wolf-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+186,wolf-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,yes,no,no,no,no,NA
+186,wolf-after,after,any career stage,not applicable,yes,no,no,no,yes,no,no,no,yes,no,no,no,no,NA
+187,bear-before,before,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,yes,5000
+187,bear-after,after,any career stage,not applicable,no,no,no,no,yes,no,no,no,yes,yes,no,no,yes,5000
+188,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1276
+188,bear-after,after,"student, early-career",not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,1342
+189,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,676
+189,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,yes,705
+190,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,NA
+190,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,yes,no,no,no,no,no,yes,NA
+191,bear-before,before,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,not available,NA
+191,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,yes,no,no,no,no,NA
+192,bear-before,before,any career stage,not applicable,no,yes,yes,no,no,no,no,no,no,no,no,no,no,NA
+192,bear-after,after,any career stage,not applicable,no,yes,yes,no,no,no,no,no,no,no,no,no,no,NA
+193,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,NA
+193,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,626
+194,bear-before,before,any career stage,no,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+194,bear-after,after,any career stage,no,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+195,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,yes,no,yes,5000
+195,wolf-after,after,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,yes,no,yes,5000
+196,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+196,wolf-after,after,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+197,bear-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,yes,1000
+197,bear-after,after,any career stage,not applicable,no,no,no,no,no,no,no,yes,no,no,no,yes,yes,2000
+198,bear-before,before,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,yes,no,no,NA
+198,bear-after,after,any career stage,not applicable,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+199,wolf-before,before,"student, early-career",no,no,yes,no,no,no,no,yes,yes,no,no,yes,no,yes,500
+199,wolf-after,after,"student, early-career",no,no,yes,no,no,no,no,yes,yes,no,no,yes,no,yes,500
+200,wolf-before,before,any career stage,not applicable,no,no,no,no,no,no,no,no,no,no,no,no,no,NA
+200,wolf-after,after,"student, early-career",no,no,yes,no,no,yes,no,no,no,no,no,no,yes,no,NA
+201,bear-before,before,any career stage,not applicable,no,yes,no,no,yes,no,no,no,no,no,no,no,no,NA
+201,bear-after,after,"student, early-career",no,yes,yes,no,no,yes,no,no,no,no,no,no,no,yes,22988
+202,bear-before,before,early-career,no,no,yes,no,no,no,no,no,no,no,no,no,no,no,NA
+202,bear-after,after,"student, early-career",yes,yes,yes,no,no,yes,yes,yes,no,no,no,yes,no,no,NA
